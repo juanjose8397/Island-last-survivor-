@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><meta name="theme-color" content="#101914"><title>ISLAND: LAST SURVIVORS</title></head>
+<body><div id="app"><canvas id="game"></canvas>
+<div id="title"><strong>ISLAND</strong><span>LAST SURVIVORS</span></div>
+<div id="hud"><div class="stats">
+<div>❤️ SALUD <b id="health">100</b></div><div>🍖 HAMBRE <b id="hunger">100</b></div><div>💧 SED <b id="thirst">100</b></div>
+<div>🪵 MADERA <b id="wood">0</b></div><div>🪨 PIEDRA <b id="stone">0</b></div><div>👥 JUGADORES <b id="players">1/8</b></div></div>
+<div id="objective">OBJETIVO: Explora la isla y recoge recursos.</div><div id="message">WASD · Ratón · E recoger · Espacio atacar</div></div>
+<div id="start"><div class="panel"><p class="eyebrow">PROTOTIPO MULTIJUGADOR · VERSIÓN 0.2</p><h1>ISLAND: LAST SURVIVORS</h1>
+<p>Sobrevive en una isla infestada. Crea una sala o únete con un código.</p>
+<label>Tu nombre<input id="playerName" maxlength="18" value="Superviviente"></label>
+<button id="createRoom">CREAR PARTIDA</button><div class="joinline"><input id="roomCode" maxlength="12" placeholder="ID de sala"><button id="joinRoom">UNIRSE</button></div>
+<p id="roomInfo" class="roominfo">Servidor no conectado. Puedes jugar localmente.</p><button id="localPlay" class="secondary">JUGAR EN MODO LOCAL</button>
+<small>Para jugar online, el servidor debe estar iniciado y accesible desde Internet.</small></div></div>
+<div id="mobile"><button id="forward">▲</button><button id="left">◀</button><button id="back">▼</button><button id="right">▶</button><button id="attack">GOLPE</button><button id="collect">RECOGER</button></div>
+</div><script type="module" src="/src/main.ts"></script></body></html>
